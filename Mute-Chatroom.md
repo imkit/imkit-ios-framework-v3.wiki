@@ -1,3 +1,6 @@
+Mute chatroom to disable any notifications from the room.
+Unmute chatroom to enable notifications from the room.
+
 ### Tasks
 
 * IMMuteRoomTask
