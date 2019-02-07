@@ -110,3 +110,21 @@ IMUnsubscribeTask().perform().done { _ in
     print(error)
 }
 ```
+### Tasks
+
+* IMSubscribeTask
+```swift
+IMSubscribeTask().perform(fcmToken: String, type: String)
+```
+| Parameter |  Type  | Required/Optional | Default Value | Description                          |
+|-----------|:------:|:-----------------:|:-------------:|--------------------------------------|
+| fcmToken  | String |      Required     |               |                                      |
+| type      | String |      Optional     |    `"fcm"`    | `"fcm"` for FCM and `"ios"` fon APNS |
+
+* IMUnsubscribeTask
+```swift
+IMUnsubscribeTask().perform(type: String)
+```
+| Parameter |  Type  | Required/Optional | Default Value | Description                          |
+|-----------|:------:|:-----------------:|:-------------:|--------------------------------------|
+| type      | String |      Optional     |    `"fcm"`    | `"fcm"` for FCM and `"ios"` fon APNS |
