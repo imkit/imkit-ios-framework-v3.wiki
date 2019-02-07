@@ -132,6 +132,7 @@ IMUnsubscribeTask().perform(type: String)
 ### Localization
 
 Add following lines to `Localizable.strings` in your xcode project.
+
 en
 ```strings
 "im_loc_text" = "%@";
