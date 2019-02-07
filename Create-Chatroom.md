@@ -19,7 +19,7 @@ IMCreateDirectChatTask().perform(roomName: String?, coverURL: URL?, description:
 | Parameter              |   Type  | Required/Optional | Default Value | Description                                                       |
 |------------------------|:-------:|:-----------------:|:-------------:|-------------------------------------------------------------------|
 | roomName               | String? |      Optional     |      nil      | displayed name of the chatroom                                    |
-| coverURL               |   URL?  |      Optional     |      nil      | cover of the chatroom                                             |
+| coverURL               |   URL?  |      Optional     |      nil      | cover URL of the chatroom                                             |
 | description            | String? |      Optional     |      nil      | description of the chatroom                                       |
 | invitee                |  String |      Required     |               | user id of invitee                                                |
 | isSystemMessageEnabled |   Bool  |      Optional     |     false     | dertermine if a system message should be appended to the chatroom |
@@ -34,7 +34,7 @@ IMCreateGroupChatTask().perform(roomName: String?, coverURL: URL?, description: 
 | Parameter              |   Type   | Required/Optional | Default Value | Description                                                       |
 |------------------------|:--------:|:-----------------:|:-------------:|-------------------------------------------------------------------|
 | roomName               |  String? |      Optional     |      nil      | displayed name of the chatroom                                    |
-| coverURL               |   URL?   |      Optional     |      nil      | cover of the chatroom                                             |
+| coverURL               |   URL?   |      Optional     |      nil      | cover URL of the chatroom                                             |
 | description            |  String? |      Optional     |      nil      | description of the chatroom                                       |
 | invitees               | [String] |      Required     |               | user ids of invitees                                              |
 | isSystemMessageEnabled |   Bool   |      Optional     |      true     | dertermine if a system message should be appended to the chatroom |
