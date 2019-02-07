@@ -128,3 +128,37 @@ IMUnsubscribeTask().perform(type: String)
 | Parameter |  Type  | Required/Optional | Default Value | Description                          |
 |-----------|:------:|:-----------------:|:-------------:|--------------------------------------|
 | type      | String |      Optional     |    `"fcm"`    | `"fcm"` for FCM and `"ios"` fon APNS |
+
+### Localization
+
+Add following lines to `Localizable.strings`
+en
+```strings
+"im_loc_text" = "%@";
+"im_loc_image" = "sent a photo";
+"im_loc_audio" = "sent a voice message";
+"im_loc_video" = "sent a video";
+"im_loc_file" = "sent a file";
+"im_loc_location" = "sent a location";
+"im_loc_sticker" = "sent a sticker";
+"im_loc_joinRoom" = "joined the chat";
+"im_loc_leaveRoom" = "left the chat";
+"im_loc_addMember" = "invited %@";
+"im_loc_deleteMember" = "kicked %@";
+"im_loc_addMembers" = "invited %@";
+```
+zh-Hant
+```strings
+"im_loc_text" = "%@";
+"im_loc_image" = "傳送了照片";
+"im_loc_audio" = "傳送了語音訊息";
+"im_loc_video" = "傳送了影片";
+"im_loc_file" = "傳送了檔案";
+"im_loc_location" = "傳送了位置";
+"im_loc_sticker" = "傳送了貼圖";
+"im_loc_joinRoom" = "加入聊天";
+"im_loc_leaveRoom" = "離開聊天";
+"im_loc_addMember" = "邀請 %@ 加入";
+"im_loc_deleteMember" = "將 %@ 踢出";
+"im_loc_addMembers" = "邀請 %@ 加入";
+```
