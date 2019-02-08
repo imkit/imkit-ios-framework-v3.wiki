@@ -186,28 +186,14 @@ class MessagesViewController: IMMessagesViewController {
 }
 ```
 
-### Task
+### Tasks
 
 We wrap all our task using [PromiseKit](https://github.com/mxcl/PromiseKit). Before using IMKit, you should know how to deal with promise.
 
-```swift
-// There are tow types of chat room, direct char and group chat
-IMCreateDirectChatTask().perform(roomName: <#T##String?#>, coverURL: <#T##URL?#>, description: <#T##String?#>, invitee: <#T##String#>, isSystemMessageEnabled: <#T##Bool#>)
-IMCreateGroupChatTask().perform(roomName: <#T##String?#>, coverURL: <#T##URL?#>, description: <#T##String?#>, invitees: <#T##[String]#>, isSystemMessageEnabled: <#T##Bool#>)
-
-IMAddMembersTask().perform(roomID: <#T##String#>, invitees: <#T##[String]#>, isSystemMessageEnabled: <#T##Bool#>)
-IMJoinRoomTask().perform(id: <#T##String#>)
-IMDeleteMemberTask().perform(roomdID: <#T##String#>, uid: <#T##String#>)
-
-IMMuteRoomTask().perform(id: <#T##String#>)
-IMUnmuteRoomTask().perform(id: <#T##String#>)
-
-// These are for push notifications. Type needs to be `fcm` for using Firebase Cloud Messaging and `ios` for APNS
-IMSubscribeTask().perform(fcmToken: <#T##String#>, type: <#T##String#>)
-IMUnsubscribeTask().perform(fcmToken: <#T##String#>, type: <#T##String#>)
-
-IMUpdateRoomTask().perform(id: <#T##String#>, name: <#T##String?#>, coverURL: <#T##URL?#>)
-IMUpdateMyProfileTask().perform(nickname: <#T##String?#>, avatarURL: <#T##URL?#>, description: <#T##String?#>)
-IMFetchBadgeTask().perform()
-IMFetchMyProfileTask().perform()
-```
+* [Create Chatroom](https://github.com/imkit/imkit-ios-framework-v3/wiki/Create-Chatroom)
+* [Join Leave Chatroom](https://github.com/imkit/imkit-ios-framework-v3/wiki/Join-Leave-Chatroom)
+* [Mute Chatroom](https://github.com/imkit/imkit-ios-framework-v3/wiki/Mute-Chatroom)
+* [Notification](https://github.com/imkit/imkit-ios-framework-v3/wiki/Notification)
+* [Profile](https://github.com/imkit/imkit-ios-framework-v3/wiki/Profile)
+* [Update Room](https://github.com/imkit/imkit-ios-framework-v3/wiki/Update-Room)
+* [Application Icon Badge Number](https://github.com/imkit/imkit-ios-framework-v3/wiki/Application-Icon-Badge-Number)
