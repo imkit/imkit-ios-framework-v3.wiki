@@ -48,6 +48,7 @@ extension AppDelegate: UNUserNotificationCenterDelegate {
         
         // Change this to your preferred presentation option
         completionHandler([])
+        // completionHandler([.alert, .badge, .sound])
     }
     
     func userNotificationCenter(_ center: UNUserNotificationCenter,
