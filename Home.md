@@ -58,6 +58,13 @@ In demo app, we use `IMFetchTokenTask` to get the token just for demo. In real c
 IMKit.token = token
 IMKit.uid = uid
 ```
+Then, specify following privacy purpose String in Info.plist.
+```
+Privacy - Camera Usage Description
+Privacy - Microphone Usage Description
+Privacy - Photo Library Additions Usage Description
+Privacy - Photo Library Usage Description
+```
 
 Congratulations! From now on, leverage the powerful IMKit.
 
