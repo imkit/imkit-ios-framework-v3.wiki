@@ -62,3 +62,5 @@ class MessagesViewController: IMMessagesViewController {
 }
 
 ```
+
+[Demo App](https://github.com/imkit/imkit-ios-sdk-v3)
