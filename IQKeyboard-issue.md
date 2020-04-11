@@ -1,0 +1,10 @@
+If you use IQKeyboard in your project, please disable it using following code.
+
+```swift
+IQKeyboardManager.shared.disabledDistanceHandlingClasses.append(IMMessagesViewController.self)
+IQKeyboardManager.shared.disabledToolbarClasses.append(IMMessagesViewController.self)
+IQKeyboardManager.shared.disabledTouchResignedClasses.append(IMMessagesViewController.self)
+IQKeyboardManager.shared.disabledDistanceHandlingClasses.append(IMInputAccessoryViewController.self)
+IQKeyboardManager.shared.disabledToolbarClasses.append(IMInputAccessoryViewController.self)
+IQKeyboardManager.shared.disabledTouchResignedClasses.append(IMInputAccessoryViewController.self)
+```
