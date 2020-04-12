@@ -25,7 +25,7 @@ IMKit is a live chat platform solution, more detail please visit: https://imkit.
 [CocoaPods](https://cocoapods.org) is a dependency manager for Cocoa projects. For usage and installation instructions, visit their website. To integrate IMKit into your Xcode project using CocoaPods, specify it in your `Podfile`:
 
 ```ruby
-pod 'IMKit', :git => 'https://github.com/imkit/imkit-ios-framework-v3.git', :branch => 'swift4.2'
+pod 'IMKit', :git => 'https://github.com/imkit/imkit-ios-framework-v3.git', :branch => 'swift5.2'
 ```
 We enhanced [IGListKit](https://github.com/Instagram/IGListKit) and [SwiftLinkPreview](https://github.com/LeonardoCardoso/SwiftLinkPreview) to fit our need. So also specify them in your `Podfile`:
 
@@ -49,7 +49,7 @@ In your App Delegate, initialize IMKit with your client key and chat server url:
 ```swift
 import IMKit
 func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
-    IMKit.configure(apiKey: "", clientKey: "fangho_imkit_0412_2018_001_clientkey", chatServerURL: URL(string: "https://chat.fangho.com")!, authServerURL: URL(string: "https://auth.fangho.com")!, bucket: "chatserver-upload")
+    IMKit.configure(clientKey: "fangho_imkit_0412_2018_001_clientkey", chatServerURL: URL(string: "https://chat.fangho.com")!)
     return true
 }
 ```
