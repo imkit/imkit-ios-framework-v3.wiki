@@ -44,7 +44,7 @@ pod 'IGListKit', :git => 'https://github.com/imkit/IGListKit.git'
 pod 'SwiftLinkPreview', :git => 'https://github.com/imkit/SwiftLinkPreview.git'
 ```
 Note: If you run app using simulators, add arm64 for Excluded Architectures in target's Build Settings.
-
+https://stackoverflow.com/questions/66948010/no-such-module-error-in-xcode-12-4-apple-m1
 ## Quick Start - Demo App
 ```bash
 $ git clone https://github.com/imkit/imkit-ios-sdk-v3.git
